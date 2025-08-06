@@ -1,7 +1,7 @@
 create table student
 (
     student_id bigint auto_increment primary key,
-    name       varchar(100) not null
+    name       varchar(100) not  null
 );
 create table course
 (
